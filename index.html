@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -63,7 +62,7 @@
 
       <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700" aria-label="Primary navigation">
         <a href="#services" class="hover:text-ink transition-colors">Services</a>
-        <a href="#hub" class="hover:text-ink transition-colors">Packing &amp; Routes</a>
+        <a href="#hub" class="hover:text-ink transition-colors">Planner &amp; Routes</a>
         <a href="#office" class="hover:text-ink transition-colors">Kakkanad Office</a>
       </nav>
 
@@ -265,53 +264,64 @@
       </div>
     </section>
 
-    <!-- Unified Packing Inspector + Routes & Steps Hub -->
-    <section id="hub" class="bg-white border-y border-line py-10 sm:py-14">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-start">
+    <!-- Unified Truck & Crew Planner + Routes & Steps Hub -->
+    <section id="hub" class="bg-white border-y border-line py-10 sm:py-12">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-6 lg:gap-8 items-start">
 
-        <!-- Left: 3D Packing Shield (5 cols) -->
-        <div class="lg:col-span-5 space-y-4">
+        <!-- Left: Interactive Truck & Crew Planner (5 cols) -->
+        <div class="md:col-span-5 space-y-4">
           <div>
-            <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wider">4-Layer Protection</p>
-            <h2 class="font-display text-xl sm:text-2xl font-bold text-ink mt-1">Inspect our packing wrap</h2>
+            <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wider">Move Planner</p>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-ink mt-1">See what crew &amp; truck you get</h2>
           </div>
 
-          <div class="bg-pine rounded-2xl p-4 border border-emerald-950">
-            <div class="flex items-center justify-between text-[11px] text-emerald-200 mb-2">
-              <span class="font-mono">3D CARGO SHIELD</span>
-              <span id="layerReadout" class="px-2 py-0.5 rounded bg-pinedeep border border-emerald-700 font-mono text-amber-300">LAYER 01: BUBBLE CUSHION</span>
-            </div>
-            <div class="h-52 sm:h-56 w-full relative">
-              <canvas id="crateCanvas" class="w-full h-full cursor-grab active:cursor-grabbing"></canvas>
-            </div>
-            <div class="flex items-center justify-between text-[11px] text-emerald-200/80 mt-2">
-              <span>Drag to rotate</span>
-              <button type="button" id="resetCrateBtn" class="underline hover:text-white cursor-pointer">Reset</button>
-            </div>
+          <div id="loadTabs" class="grid grid-cols-4 gap-1.5" role="tablist" aria-label="Move size presets">
+            <button type="button" role="tab" aria-selected="false" data-load="1bhk" class="tab-btn min-h-[40px] px-2 rounded-lg border border-line bg-paper text-xs font-semibold cursor-pointer">1 BHK</button>
+            <button type="button" role="tab" aria-selected="true" data-load="2bhk" class="tab-btn min-h-[40px] px-2 rounded-lg border border-line bg-paper text-xs font-semibold cursor-pointer">2 BHK</button>
+            <button type="button" role="tab" aria-selected="false" data-load="3bhk" class="tab-btn min-h-[40px] px-2 rounded-lg border border-line bg-paper text-xs font-semibold cursor-pointer">3+ BHK</button>
+            <button type="button" role="tab" aria-selected="false" data-load="office" class="tab-btn min-h-[40px] px-2 rounded-lg border border-line bg-paper text-xs font-semibold cursor-pointer">Office</button>
           </div>
 
-          <!-- Compact 2x2 Layer Switcher -->
-          <div id="layerTabs" class="grid grid-cols-2 gap-2" role="tablist" aria-label="Packing layers">
-            <button type="button" role="tab" aria-selected="true" data-layer="0" class="tab-btn px-3 py-2.5 rounded-lg border border-line bg-paper text-left text-xs font-semibold cursor-pointer">01. Bubble Cushion</button>
-            <button type="button" role="tab" aria-selected="false" data-layer="1" class="tab-btn px-3 py-2.5 rounded-lg border border-line bg-paper text-left text-xs font-semibold cursor-pointer">02. 5-Ply Corrugated</button>
-            <button type="button" role="tab" aria-selected="false" data-layer="2" class="tab-btn px-3 py-2.5 rounded-lg border border-line bg-paper text-left text-xs font-semibold cursor-pointer">03. Foam Corner Guard</button>
-            <button type="button" role="tab" aria-selected="false" data-layer="3" class="tab-btn px-3 py-2.5 rounded-lg border border-line bg-paper text-left text-xs font-semibold cursor-pointer">04. Waterproof Seal</button>
+          <div class="bg-paper rounded-2xl p-5 border border-line space-y-4">
+            <div class="flex items-start justify-between gap-3 pb-3.5 border-b border-line">
+              <div>
+                <div class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Recommended Carrier</div>
+                <div id="loadTruck" class="font-display text-lg font-bold text-ink mt-0.5"></div>
+                <div id="loadCrew" class="text-xs font-medium text-pine mt-0.5"></div>
+              </div>
+              <div class="w-11 h-11 rounded-xl bg-pine text-white flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+                </svg>
+              </div>
+            </div>
+
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-wider text-slate-500 mb-2">Included Packing Kit &amp; Handling</div>
+              <ul id="loadItems" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700"></ul>
+            </div>
+
+            <div class="pt-2 flex items-center justify-between gap-3">
+              <span class="text-[11px] text-slate-500">Final size confirmed on WhatsApp survey</span>
+              <button type="button" id="applyLoadBtn" class="min-h-[40px] px-3.5 rounded-lg bg-signal hover:bg-signalhover text-white text-xs font-semibold transition-colors shrink-0 cursor-pointer">
+                Use in Quote &rarr;
+              </button>
+            </div>
           </div>
-          <p id="layerDesc" class="text-xs sm:text-sm text-slate-600 bg-paper border border-line rounded-lg px-3.5 py-2.5 leading-relaxed"></p>
         </div>
 
         <!-- Right: Routes + Compact 4-Step Process (7 cols) -->
-        <div class="lg:col-span-7 space-y-6">
+        <div class="md:col-span-7 space-y-5">
           <div class="bg-pinedeep text-white rounded-2xl p-5 sm:p-6 border border-emerald-950">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-5">
               <div>
                 <p class="font-mono text-xs font-semibold text-amber-300 uppercase tracking-wider">Active Corridors</p>
                 <h2 class="font-display text-xl sm:text-2xl font-bold mt-0.5">Tap a route to quote</h2>
               </div>
-              <div id="routeTabs" class="flex flex-wrap gap-1.5" role="tablist" aria-label="Route regions">
-                <button type="button" role="tab" aria-selected="true" data-region="kochi" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 text-xs font-semibold cursor-pointer">Kochi Local</button>
-                <button type="button" role="tab" aria-selected="false" data-region="kerala" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 bg-pine text-emerald-100 text-xs font-semibold cursor-pointer">Kerala</button>
-                <button type="button" role="tab" aria-selected="false" data-region="india" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 bg-pine text-emerald-100 text-xs font-semibold cursor-pointer">Pan-India</button>
+              <div id="routeTabs" class="flex flex-nowrap gap-1.5" role="tablist" aria-label="Route regions">
+                <button type="button" role="tab" aria-selected="true" data-region="kochi" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 text-xs font-semibold whitespace-nowrap cursor-pointer">Kochi Local</button>
+                <button type="button" role="tab" aria-selected="false" data-region="kerala" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 bg-pine text-emerald-100 text-xs font-semibold whitespace-nowrap cursor-pointer">Kerala</button>
+                <button type="button" role="tab" aria-selected="false" data-region="india" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 bg-pine text-emerald-100 text-xs font-semibold whitespace-nowrap cursor-pointer">Pan-India</button>
               </div>
             </div>
 
@@ -436,10 +446,11 @@
         }
       }
 
-      function applyPrefill({ pickup, drop, moveType, scroll = true }) {
+      function applyPrefill({ pickup, drop, moveType, packing, scroll = true }) {
         if (pickup) fields.pickup.value = pickup;
         if (drop) fields.drop.value = drop;
         if (moveType) fields.moveType.value = moveType;
+        if (packing) fields.packing.value = packing;
         feedbackEl.classList.add('hidden');
         syncPreview();
         if (scroll) {
@@ -535,113 +546,68 @@
 
       renderRoutes('kochi');
 
-      // 3D Packing Shield (single focused WebGL context, pauses when offscreen/hidden)
-      const LAYER_INFO = [
-        { label: 'LAYER 01: BUBBLE CUSHION', desc: 'Dual-density air bubble wrap cushions LED TVs, monitors, and glass items against road shock.' },
-        { label: 'LAYER 02: 5-PLY CORRUGATED', desc: 'Heavy-duty corrugated rolls and cartons stop scratches on wardrobes, fridges, and appliances.' },
-        { label: 'LAYER 03: FOAM EDGE GUARDS', desc: 'Reinforced corner foam protects furniture frames inside tight stairwells and service lifts.' },
-        { label: 'LAYER 04: WATERPROOF SEAL', desc: 'Tight monsoon-proof stretch wrap locks out rain, dust, and humidity during transit.' }
-      ];
+      // Truck & Crew Planner (single-source lookup)
+      const LOAD_PLANS = {
+        '1bhk': {
+          truck: 'Mini / 10 ft Closed Carrier',
+          crew: '2–3 Trained Packers · ~3 hrs local',
+          moveType: '1 BHK Home',
+          packing: 'Standard 2-Layer',
+          items: ['5-ply cartons & tape', 'Bubble wrap for TV & glass', 'Appliance & mattress cover', 'Loading & room placement']
+        },
+        '2bhk': {
+          truck: '14 ft Closed Container Truck',
+          crew: '3–4 Trained Packers · ~4–5 hrs local',
+          moveType: '2 BHK Home',
+          packing: '3-Layer + Foam',
+          items: ['Cartons + wardrobe boxes', 'Bubble & foam edge guards', 'Bed & table dismantling', 'Monsoon-proof stretch wrap']
+        },
+        '3bhk': {
+          truck: '17–19 ft Dedicated Carrier',
+          crew: '4–5 Trained Packers · ~5–7 hrs local',
+          moveType: '3+ BHK / Villa',
+          packing: 'Full Pack & Unpack',
+          items: ['Heavy furniture crating', '3-layer fragile protection', 'Full dismantle & reassembly', 'Room-by-room unpacking']
+        },
+        'office': {
+          truck: 'Dedicated IT & Crate Carrier',
+          crew: '4+ Crew · Night / Weekend Slot',
+          moveType: 'IT / Office Shift',
+          packing: '3-Layer + Foam',
+          items: ['Anti-static monitor sleeves', 'Labeled IT & file crates', 'Workstation dismantle/setup', 'Zero weekday downtime']
+        }
+      };
 
-      const canvas = $('crateCanvas');
-      const layerReadout = $('layerReadout');
-      const layerDesc = $('layerDesc');
-      const layerTabs = $('layerTabs');
-      let setVisualLayer = () => {};
+      const loadTabs = $('loadTabs');
+      let activeLoadKey = '2bhk';
 
-      if (canvas && window.THREE) {
-        try {
-          const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-          renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-          const scene = new THREE.Scene();
-          const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 50);
-          camera.position.set(3.0, 2.3, 4.0);
-          camera.lookAt(0, 0, 0);
-
-          const resize = () => {
-            const w = canvas.parentElement.clientWidth || 360;
-            const h = canvas.parentElement.clientHeight || 220;
-            renderer.setSize(w, h, false);
-            camera.aspect = w / h;
-            camera.updateProjectionMatrix();
-          };
-          resize();
-          window.addEventListener('resize', resize);
-
-          scene.add(new THREE.AmbientLight(0xffffff, 0.85));
-          const light = new THREE.DirectionalLight(0xfff7ed, 1.1);
-          light.position.set(4, 6, 5);
-          scene.add(light);
-
-          const crate = new THREE.Group();
-          scene.add(crate);
-
-          crate.add(new THREE.Mesh(
-            new THREE.BoxGeometry(1.1, 0.86, 0.62),
-            new THREE.MeshStandardMaterial({ color: 0xf6f5f1, roughness: 0.4 })
-          ));
-
-          const meshes = [
-            new THREE.Mesh(new THREE.BoxGeometry(1.32, 1.06, 0.84), new THREE.MeshStandardMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.35 })),
-            new THREE.Mesh(new THREE.BoxGeometry(1.56, 1.28, 1.06), new THREE.MeshStandardMaterial({ color: 0xd97706, transparent: true, opacity: 0.5 })),
-            new THREE.Mesh(new THREE.BoxGeometry(1.68, 1.40, 1.18), new THREE.MeshBasicMaterial({ color: 0xea580c, wireframe: true, transparent: true, opacity: 0.9 })),
-            new THREE.Mesh(new THREE.BoxGeometry(1.82, 1.52, 1.30), new THREE.MeshStandardMaterial({ color: 0x34d399, transparent: true, opacity: 0.2 }))
-          ];
-          const baseOpacities = [0.35, 0.5, 0.9, 0.22];
-          meshes.forEach((m) => crate.add(m));
-
-          setVisualLayer = (idx) => {
-            meshes.forEach((m, i) => {
-              const active = i === idx;
-              m.material.opacity = active ? Math.min(0.95, baseOpacities[i] + 0.38) : 0.12;
-              const s = active ? 1.06 : 0.98;
-              m.scale.set(s, s, s);
-            });
-          };
-
-          let dragging = false, px = 0, py = 0, ry = 0.55, rx = 0.25, visible = true;
-          canvas.addEventListener('pointerdown', (e) => { dragging = true; px = e.clientX; py = e.clientY; });
-          window.addEventListener('pointerup', () => { dragging = false; });
-          window.addEventListener('pointermove', (e) => {
-            if (!dragging) return;
-            ry += (e.clientX - px) * 0.01;
-            rx = Math.max(-0.8, Math.min(0.8, rx + (e.clientY - py) * 0.01));
-            px = e.clientX; py = e.clientY;
-          });
-          $('resetCrateBtn').addEventListener('click', () => { ry = 0.55; rx = 0.25; });
-
-          if ('IntersectionObserver' in window) {
-            new IntersectionObserver((entries) => { visible = entries[0].isIntersecting; }, { threshold: 0.05 }).observe(canvas);
-          }
-
-          const tick = () => {
-            if (visible && !document.hidden) {
-              if (!dragging && !reducedMotion) ry += 0.0035;
-              crate.rotation.y += (ry - crate.rotation.y) * 0.14;
-              crate.rotation.x += (rx - crate.rotation.x) * 0.14;
-              renderer.render(scene, camera);
-            }
-            requestAnimationFrame(tick);
-          };
-          tick();
-        } catch (err) { /* WebGL unavailable fallback: text controls remain active */ }
-      }
-
-      function selectLayer(idx) {
-        layerTabs.querySelectorAll('.tab-btn').forEach((btn, i) => {
-          btn.setAttribute('aria-selected', String(i === idx));
+      function renderLoadPlan(key) {
+        const plan = LOAD_PLANS[key] || LOAD_PLANS['2bhk'];
+        activeLoadKey = key;
+        loadTabs.querySelectorAll('.tab-btn').forEach((btn) => {
+          btn.setAttribute('aria-selected', String(btn.dataset.load === key));
         });
-        layerReadout.textContent = LAYER_INFO[idx].label;
-        layerDesc.textContent = LAYER_INFO[idx].desc;
-        setVisualLayer(idx);
+        $('loadTruck').textContent = plan.truck;
+        $('loadCrew').textContent = plan.crew;
+        $('loadItems').innerHTML = plan.items.map((txt) => `
+          <li class="flex items-center gap-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-signal shrink-0" aria-hidden="true"></span>
+            <span>${txt}</span>
+          </li>
+        `).join('');
       }
 
-      layerTabs.addEventListener('click', (e) => {
-        const btn = e.target.closest('[data-layer]');
-        if (btn) selectLayer(Number(btn.dataset.layer));
+      loadTabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-load]');
+        if (btn) renderLoadPlan(btn.dataset.load);
       });
 
-      selectLayer(0);
+      $('applyLoadBtn').addEventListener('click', () => {
+        const plan = LOAD_PLANS[activeLoadKey];
+        if (plan) applyPrefill({ moveType: plan.moveType, packing: plan.packing, scroll: true });
+      });
+
+      renderLoadPlan('2bhk');
     })();
   </script>
 </body>
