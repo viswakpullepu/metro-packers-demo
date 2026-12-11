@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Metro Packers and Movers — Kakkanad, Kochi | 24/7 Home &amp; Office Relocation</title>
-  <meta name="description" content="Metro Packers and Movers near Infopark, Kakkanad, Kochi. 4.9-star rated home shifting, Infopark office relocation, car &amp; bike carriers, and multi-layer packing across Kerala and India. Open 24 hours." />
+  <meta name="description" content="Metro Packers and Movers near Infopark, Kakkanad, Kochi. 4.9-star rated home shifting, Infopark office moves, and vehicle transport. Open 24 hours." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23153229'/%3E%3Cpath d='M16 44V20l16 12 16-12v24' fill='none' stroke='%23EA580C' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script>
@@ -35,50 +35,11 @@
     }
   </script>
   <style>
-    :root {
-      --paper: #F6F5F1;
-      --ink: #111C18;
-      --pine: #153229;
-      --signal: #EA580C;
-    }
-    body {
-      background-color: var(--paper);
-      color: var(--ink);
-    }
-    .marquee-track {
-      display: flex;
-      width: max-content;
-      animation: metro-marquee 30s linear infinite;
-    }
-    .marquee-track:hover {
-      animation-play-state: paused;
-    }
-    @keyframes metro-marquee {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-    .layer-tab[aria-selected="true"] {
-      background-color: #153229;
-      color: #FFFFFF;
-      border-color: #153229;
-    }
-    .layer-tab[aria-selected="true"] .layer-num {
-      background-color: #EA580C;
-      color: #FFFFFF;
-    }
-    .route-tab[aria-selected="true"] {
-      background-color: #EA580C;
-      color: #FFFFFF;
-      border-color: #EA580C;
-    }
+    body { background-color: #F6F5F1; color: #111C18; }
+    .tab-btn[aria-selected="true"] { background-color: #153229; color: #FFFFFF; border-color: #153229; }
+    .route-tab[aria-selected="true"] { background-color: #EA580C; color: #FFFFFF; border-color: #EA580C; }
     @media (prefers-reduced-motion: reduce) {
-      .marquee-track {
-        animation: none;
-      }
-      * {
-        scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
-      }
+      * { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
@@ -86,42 +47,33 @@
 
   <!-- Header -->
   <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-line">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-3">
-      <a href="#top" class="flex items-center gap-3 min-w-0">
-        <div class="w-10 h-10 rounded-xl bg-pine text-white flex items-center justify-center shrink-0 border border-emerald-900/30">
-          <svg class="w-6 h-6" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-lg bg-pine text-white flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 32 32" fill="none" aria-hidden="true">
             <path d="M6 23V9l10 8 10-8v14" stroke="#EA580C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M6 26h20" stroke="#F6F5F1" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
           </svg>
         </div>
         <div class="min-w-0">
-          <div class="font-display font-bold text-ink text-sm sm:text-base leading-tight whitespace-nowrap">
-            Metro Packers &amp; Movers
-          </div>
-          <div class="text-xs text-slate-600 whitespace-nowrap">
-            Kakkanad, Kochi <span class="hidden sm:inline">&bull; Open 24 Hours</span>
-          </div>
+          <div class="font-display font-bold text-ink text-sm sm:text-base leading-tight whitespace-nowrap">Metro Packers &amp; Movers</div>
+          <div class="text-xs text-slate-600 whitespace-nowrap">Kakkanad, Kochi <span class="hidden sm:inline">&bull; Open 24 Hours</span></div>
         </div>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700" aria-label="Primary navigation">
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700" aria-label="Primary navigation">
         <a href="#services" class="hover:text-ink transition-colors">Services</a>
-        <a href="#protection" class="hover:text-ink transition-colors">Packing Layers</a>
-        <a href="#routes" class="hover:text-ink transition-colors">Routes</a>
-        <a href="#location" class="hover:text-ink transition-colors">Kakkanad Office</a>
+        <a href="#hub" class="hover:text-ink transition-colors">Packing &amp; Routes</a>
+        <a href="#office" class="hover:text-ink transition-colors">Kakkanad Office</a>
       </nav>
 
       <div class="flex items-center gap-2 shrink-0">
-        <a href="tel:+918891505027"
-           class="hidden sm:inline-flex items-center gap-2 min-h-[44px] px-3.5 rounded-lg border border-line bg-white hover:bg-sand text-ink text-sm font-mono font-semibold transition-colors">
-          <svg class="w-4 h-4 text-signal shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
+        <a href="tel:+918891505027" class="hidden sm:inline-flex items-center min-h-[44px] px-3.5 rounded-lg border border-line bg-white hover:bg-sand text-ink text-sm font-mono font-semibold transition-colors">
           088915 05027
         </a>
         <a href="https://wa.me/918891505027?text=Hi%20Metro%20Packers%20and%20Movers%20team%2C%20I%20would%20like%20a%20moving%20quote."
            target="_blank" rel="noopener"
-           class="inline-flex items-center gap-2 min-h-[44px] px-3.5 sm:px-4 rounded-lg bg-signal hover:bg-signalhover text-white text-sm font-semibold transition-colors">
+           class="inline-flex items-center min-h-[44px] px-3.5 sm:px-4 rounded-lg bg-signal hover:bg-signalhover text-white text-sm font-semibold transition-colors">
           <span class="sm:hidden">WhatsApp</span>
           <span class="hidden sm:inline">WhatsApp Quote</span>
         </a>
@@ -130,134 +82,109 @@
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="relative overflow-hidden bg-pine text-white border-b border-emerald-950">
-      <canvas id="heroCanvas" class="absolute inset-0 w-full h-full opacity-45 pointer-events-none" aria-hidden="true"></canvas>
-
-      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-        <!-- Left Pitch -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 px-3.5 py-1.5 rounded-lg bg-pinedeep/90 border border-emerald-800/70 text-xs font-medium text-emerald-100">
-            <span class="inline-flex items-center gap-1 font-semibold text-amber-300">
-              <span>&#9733;</span> 4.9 Rating
-            </span>
-            <span class="text-emerald-600" aria-hidden="true">|</span>
-            <span>46 Verified Google Reviews</span>
-            <span class="hidden sm:inline text-emerald-600" aria-hidden="true">|</span>
+    <!-- Hero + Instant Quote -->
+    <section class="bg-pine text-white border-b border-emerald-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 px-3 py-1.5 rounded-lg bg-pinedeep border border-emerald-800/80 text-xs font-medium text-emerald-100">
+            <span class="font-semibold text-amber-300">&#9733; 4.9 Rating</span>
+            <span class="text-emerald-700" aria-hidden="true">|</span>
+            <span>46 Google Reviews</span>
+            <span class="hidden sm:inline text-emerald-700" aria-hidden="true">|</span>
             <span class="inline-flex items-center gap-1.5 text-emerald-300">
-              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-              Open 24 Hours
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>Open 24 Hours
             </span>
           </div>
 
-          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.1] text-white max-w-2xl">
-            Careful, round-the-clock shifting from Kakkanad to anywhere in India.
+          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.1] max-w-xl">
+            Careful 24/7 shifting from Kakkanad to anywhere in India.
           </h1>
 
-          <p class="text-emerald-100/90 text-base sm:text-lg max-w-xl leading-relaxed">
-            Based near Infopark Expressway, Kakkanad — Metro Packers and Movers handles apartment relocations, IT office moves, and intercity vehicle transport with multi-layer protective packing and clear door-to-door pricing.
+          <p class="text-emerald-100/90 text-sm sm:text-base max-w-xl leading-relaxed">
+            Near Infopark Expressway, Kakkanad — home shifting, Infopark office relocation, and enclosed vehicle carriers with multi-layer packing and direct door-to-door pricing.
           </p>
 
-          <!-- Real Google Review Highlight -->
-          <blockquote class="border-l-2 border-signal pl-4 py-1 max-w-lg">
-            <p class="text-sm sm:text-base text-white/95 italic leading-relaxed">
-              &ldquo;They made what is usually a stressful process completely hassle-free.&rdquo;
-            </p>
-            <footer class="text-xs text-emerald-300/90 mt-1 font-medium">
-              Verified Google Maps Customer Review &bull; Kochi
-            </footer>
+          <blockquote class="border-l-2 border-signal pl-3.5 py-0.5 max-w-lg text-sm text-white/90 italic">
+            &ldquo;They made what is usually a stressful process completely hassle-free.&rdquo;
+            <span class="block not-italic text-xs text-emerald-300 mt-1">Verified Google Maps Review &bull; Kochi</span>
           </blockquote>
 
-          <!-- Quick Action Buttons -->
           <div class="flex flex-wrap items-center gap-3 pt-1">
-            <a href="tel:+918891505027"
-               class="inline-flex items-center gap-2 min-h-[46px] px-5 rounded-lg bg-white text-ink hover:bg-sand font-semibold text-sm transition-colors">
-              <span class="font-mono">Call 088915 05027</span>
+            <a href="tel:+918891505027" class="inline-flex items-center min-h-[44px] px-4 rounded-lg bg-white text-ink hover:bg-sand font-mono font-semibold text-sm transition-colors">
+              Call 088915 05027
             </a>
-            <a href="#location"
-               class="inline-flex items-center gap-2 min-h-[46px] px-4 rounded-lg border border-emerald-700 hover:bg-pinedeep text-emerald-100 text-sm font-medium transition-colors">
-              <span>Infopark Expy Office</span>
+            <a href="https://www.google.com/maps/place/Metro+Packers+and+Movers/data=!4m7!3m6!1s0x3b080df81d5aea6b:0x498a66755afef71!8m2!3d10.0017705!4d76.3616794!16s%2Fg%2F11zd2pqvd0!19sChIJa-paHfgNCDsRce-vVWemmAQ"
+               target="_blank" rel="noopener"
+               class="inline-flex items-center min-h-[44px] px-4 rounded-lg border border-emerald-700 hover:bg-pinedeep text-emerald-100 text-sm font-medium transition-colors">
+              Google Maps &rarr;
             </a>
           </div>
         </div>
 
-        <!-- Right Interactive Quote Card -->
-        <div id="quote" class="lg:col-span-5 bg-white text-ink rounded-2xl p-5 sm:p-7 border border-line shadow-2xl">
-          <div class="flex items-start justify-between gap-3 mb-4">
+        <!-- Compact Instant Quote Card -->
+        <div id="quote" class="lg:col-span-5 bg-white text-ink rounded-2xl p-5 sm:p-6 border border-line shadow-xl">
+          <div class="flex items-center justify-between gap-2 mb-3.5">
             <div>
-              <h2 class="font-display text-xl font-bold text-ink">Instant WhatsApp Estimate</h2>
-              <p class="text-xs text-slate-600 mt-1">Fill your route below — sends straight to our 24/7 Kakkanad dispatch desk.</p>
+              <h2 class="font-display text-lg sm:text-xl font-bold text-ink">Instant WhatsApp Estimate</h2>
+              <p class="text-xs text-slate-600">Sends directly to Kakkanad dispatch (<span class="font-mono">088915 05027</span>)</p>
             </div>
-            <span class="shrink-0 px-2.5 py-1 rounded-md bg-orange-50 text-signal font-mono text-[11px] font-semibold border border-orange-200">
-              24/7 DESK
-            </span>
+            <span class="px-2 py-1 rounded bg-orange-50 text-signal font-mono text-[11px] font-semibold border border-orange-200">24/7</span>
           </div>
 
-          <form id="quoteForm" class="space-y-4">
-            <div>
-              <div class="flex items-center justify-between mb-1">
-                <label for="pickup" class="text-xs font-semibold text-slate-700">Pickup Area</label>
-                <span class="text-[11px] text-slate-500">Tap a hub or type</span>
-              </div>
-              <input id="pickup" name="pickup" type="text" required value="Kakkanad / Infopark"
-                     placeholder="e.g. Kakkanad, Edappally, Vyttila"
-                     class="w-full min-h-[44px] px-3 py-2 rounded-lg border border-slate-300 bg-paper/50 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-signal focus:border-transparent" />
-              <div class="flex flex-wrap gap-1.5 mt-2">
-                <button type="button" data-fill-pickup="Kakkanad / Infopark" class="quick-chip px-2.5 py-1 rounded-md bg-sand hover:bg-line text-xs font-medium text-ink transition-colors">Infopark</button>
-                <button type="button" data-fill-pickup="Edappally, Kochi" class="quick-chip px-2.5 py-1 rounded-md bg-sand hover:bg-line text-xs font-medium text-ink transition-colors">Edappally</button>
-                <button type="button" data-fill-pickup="Vyttila, Kochi" class="quick-chip px-2.5 py-1 rounded-md bg-sand hover:bg-line text-xs font-medium text-ink transition-colors">Vyttila</button>
-                <button type="button" data-fill-pickup="Aluva / Kalamassery" class="quick-chip px-2.5 py-1 rounded-md bg-sand hover:bg-line text-xs font-medium text-ink transition-colors">Aluva</button>
-              </div>
-            </div>
-
-            <div>
-              <div class="flex items-center justify-between mb-1">
-                <label for="drop" class="text-xs font-semibold text-slate-700">Drop City / Area</label>
-                <span class="text-[11px] text-slate-500">Local or intercity</span>
-              </div>
-              <input id="drop" name="drop" type="text" required placeholder="e.g. Bangalore, Trivandrum, Ernakulam"
-                     class="w-full min-h-[44px] px-3 py-2 rounded-lg border border-slate-300 bg-paper/50 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-signal focus:border-transparent" />
-              <div class="flex flex-wrap gap-1.5 mt-2">
-                <button type="button" data-fill-drop="Local Kochi" class="quick-chip px-2.5 py-1 rounded-md bg-sand hover:bg-line text-xs font-medium text-ink transition-colors">Local Kochi</button>
-                <button type="button" data-fill-drop="Bangalore" class="quick-chip px-2.5 py-1 rounded-md bg-sand hover:bg-line text-xs font-medium text-ink transition-colors">Bangalore</button>
-                <button type="button" data-fill-drop="Chennai" class="quick-chip px-2.5 py-1 rounded-md bg-sand hover:bg-line text-xs font-medium text-ink transition-colors">Chennai</button>
-                <button type="button" data-fill-drop="Trivandrum" class="quick-chip px-2.5 py-1 rounded-md bg-sand hover:bg-line text-xs font-medium text-ink transition-colors">Trivandrum</button>
-              </div>
-            </div>
-
+          <form id="quoteForm" class="space-y-3" novalidate>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
+                <label for="pickup" class="block text-xs font-semibold text-slate-700 mb-1">Pickup Area</label>
+                <input id="pickup" type="text" required value="Kakkanad / Infopark" placeholder="e.g. Kakkanad"
+                       class="w-full h-[44px] px-3 rounded-lg border border-slate-300 bg-paper/50 text-sm focus:outline-none focus:ring-2 focus:ring-signal" />
+              </div>
+              <div>
+                <label for="drop" class="block text-xs font-semibold text-slate-700 mb-1">Drop City / Area</label>
+                <input id="drop" type="text" required placeholder="e.g. Bangalore, Kochi"
+                       class="w-full h-[44px] px-3 rounded-lg border border-slate-300 bg-paper/50 text-sm focus:outline-none focus:ring-2 focus:ring-signal" />
+              </div>
+            </div>
+
+            <!-- Single-line Quick Hubs -->
+            <div class="flex flex-wrap items-center gap-1.5 text-xs" id="quickChips">
+              <span class="text-[11px] text-slate-500 mr-0.5">Quick drop:</span>
+              <button type="button" data-drop="Local Kochi" class="px-2.5 py-1 rounded bg-sand hover:bg-line font-medium text-ink cursor-pointer">Local Kochi</button>
+              <button type="button" data-drop="Bangalore" class="px-2.5 py-1 rounded bg-sand hover:bg-line font-medium text-ink cursor-pointer">Bangalore</button>
+              <button type="button" data-drop="Chennai" class="px-2.5 py-1 rounded bg-sand hover:bg-line font-medium text-ink cursor-pointer">Chennai</button>
+              <button type="button" data-drop="Trivandrum" class="px-2.5 py-1 rounded bg-sand hover:bg-line font-medium text-ink cursor-pointer">Trivandrum</button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
                 <label for="moveType" class="block text-xs font-semibold text-slate-700 mb-1">Move Size</label>
-                <select id="moveType" name="moveType" class="w-full min-h-[44px] px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-ink focus:outline-none focus:ring-2 focus:ring-signal">
+                <select id="moveType" class="w-full h-[44px] px-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-signal">
                   <option value="1 BHK Home">1 BHK Home</option>
                   <option value="2 BHK Home" selected>2 BHK Home</option>
                   <option value="3+ BHK / Villa">3+ BHK / Villa</option>
-                  <option value="IT / Office Relocation">IT / Office Relocation</option>
+                  <option value="IT / Office Shift">IT / Office Shift</option>
                   <option value="Car / Two-Wheeler">Car / Two-Wheeler</option>
                   <option value="PG / Few Items">PG / Few Items</option>
                 </select>
               </div>
-
               <div>
-                <label for="moveDate" class="block text-xs font-semibold text-slate-700 mb-1">Preferred Date</label>
-                <input id="moveDate" name="moveDate" type="date"
-                       class="w-full min-h-[44px] px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-ink focus:outline-none focus:ring-2 focus:ring-signal" />
+                <label for="moveDate" class="block text-xs font-semibold text-slate-700 mb-1">Move Date</label>
+                <input id="moveDate" type="date" class="w-full h-[44px] px-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-signal" />
               </div>
             </div>
 
             <div class="grid grid-cols-2 gap-3">
               <div>
                 <label for="packingLevel" class="block text-xs font-semibold text-slate-700 mb-1">Packing Tier</label>
-                <select id="packingLevel" name="packingLevel" class="w-full h-[44px] px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-ink focus:outline-none focus:ring-2 focus:ring-signal">
+                <select id="packingLevel" class="w-full h-[44px] px-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-signal">
                   <option value="Standard 2-Layer">Standard 2-Layer</option>
                   <option value="3-Layer + Foam" selected>3-Layer + Foam</option>
                   <option value="Full Pack & Unpack">Full Pack &amp; Unpack</option>
                 </select>
               </div>
               <div>
-                <label for="liftAccess" class="block text-xs font-semibold text-slate-700 mb-1">Building Access</label>
-                <select id="liftAccess" name="liftAccess" class="w-full h-[44px] px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-ink focus:outline-none focus:ring-2 focus:ring-signal">
-                  <option value="Service Lift Available" selected>Lift Available</option>
+                <label for="liftAccess" class="block text-xs font-semibold text-slate-700 mb-1">Access</label>
+                <select id="liftAccess" class="w-full h-[44px] px-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-signal">
+                  <option value="Lift Available" selected>Lift Available</option>
                   <option value="Stairs (1-2 Floors)">Stairs (1–2 Floors)</option>
                   <option value="Stairs (3+ Floors)">Stairs (3+ Floors)</option>
                   <option value="Ground / Villa">Ground / Villa</option>
@@ -265,784 +192,456 @@
               </div>
             </div>
 
-            <button type="submit"
-                    class="w-full min-h-[48px] py-3 px-4 rounded-lg bg-signal hover:bg-signalhover text-white font-semibold text-sm sm:text-base transition-colors flex items-center justify-center gap-2 cursor-pointer">
-              <span>Send Details on WhatsApp</span>
-              <span aria-hidden="true">&rarr;</span>
+            <p id="formFeedback" class="hidden text-xs font-medium text-signal" role="status"></p>
+
+            <button type="submit" class="w-full min-h-[46px] rounded-lg bg-signal hover:bg-signalhover text-white font-semibold text-sm transition-colors cursor-pointer">
+              Send Quote on WhatsApp &rarr;
             </button>
 
-            <div class="flex items-center justify-between text-[11px] text-slate-500 pt-1">
-              <span>Direct to <strong class="font-mono text-slate-700">088915 05027</strong></span>
-              <button type="button" id="togglePreviewBtn" class="underline hover:text-ink font-medium cursor-pointer">
-                Preview message
-              </button>
+            <div class="flex items-center justify-between text-[11px] text-slate-500">
+              <span>Tap &ldquo;Preview&rdquo; to verify message text</span>
+              <button type="button" id="togglePreviewBtn" class="underline hover:text-ink font-medium cursor-pointer">Preview message</button>
             </div>
-            <pre id="msgPreview" class="hidden text-[11px] font-mono bg-paper border border-line rounded-lg p-3 text-slate-700 whitespace-pre-wrap leading-relaxed"></pre>
+            <pre id="msgPreview" class="hidden text-[11px] font-mono bg-paper border border-line rounded-lg p-2.5 text-slate-700 whitespace-pre-wrap leading-relaxed"></pre>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- Corridor Marquee Strip -->
-    <div class="bg-signal text-white py-3 overflow-hidden border-b border-orange-700">
-      <div class="marquee-track text-xs sm:text-sm font-semibold tracking-wide">
-        <div class="flex items-center gap-8 pr-8">
-          <span>KAKKANAD &amp; INFOPARK LOCAL SHIFTING</span><span aria-hidden="true">&bull;</span>
-          <span>KOCHI &rarr; BANGALORE EXPRESS</span><span aria-hidden="true">&bull;</span>
-          <span>KOCHI &rarr; CHENNAI CARRIER</span><span aria-hidden="true">&bull;</span>
-          <span>KOCHI &rarr; TRIVANDRUM &amp; CALICUT</span><span aria-hidden="true">&bull;</span>
-          <span>KOCHI &rarr; HYDERABAD &amp; PUNE</span><span aria-hidden="true">&bull;</span>
-          <span>24/7 DISPATCH &bull; 4.9&#9733; ON GOOGLE MAPS</span><span aria-hidden="true">&bull;</span>
+    <!-- Services: Clean 4-Card Grid -->
+    <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-7">
+        <div>
+          <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wider">Services</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-ink tracking-tight mt-1">Home, office, and vehicle relocation</h2>
         </div>
-        <div class="flex items-center gap-8 pr-8" aria-hidden="true">
-          <span>KAKKANAD &amp; INFOPARK LOCAL SHIFTING</span><span>&bull;</span>
-          <span>KOCHI &rarr; BANGALORE EXPRESS</span><span>&bull;</span>
-          <span>KOCHI &rarr; CHENNAI CARRIER</span><span>&bull;</span>
-          <span>KOCHI &rarr; TRIVANDRUM &amp; CALICUT</span><span>&bull;</span>
-          <span>KOCHI &rarr; HYDERABAD &amp; PUNE</span><span>&bull;</span>
-          <span>24/7 DISPATCH &bull; 4.9&#9733; ON GOOGLE MAPS</span><span>&bull;</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Verified Credentials Strip -->
-    <section class="bg-white border-b border-line">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-7 grid grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="border-l-2 border-signal pl-4">
-          <div class="font-display text-2xl sm:text-3xl font-bold text-ink">4.9 / 5.0</div>
-          <div class="text-xs sm:text-sm text-slate-600 mt-0.5">Google Maps Rating</div>
-        </div>
-        <div class="border-l-2 border-pine pl-4">
-          <div class="font-display text-2xl sm:text-3xl font-bold text-ink">46 Reviews</div>
-          <div class="text-xs sm:text-sm text-slate-600 mt-0.5">Verified Customer Feedback</div>
-        </div>
-        <div class="border-l-2 border-pine pl-4">
-          <div class="font-display text-2xl sm:text-3xl font-bold text-ink">24 Hours</div>
-          <div class="text-xs sm:text-sm text-slate-600 mt-0.5">Open Day &amp; Night</div>
-        </div>
-        <div class="border-l-2 border-pine pl-4">
-          <div class="font-display text-2xl sm:text-3xl font-bold text-ink">Infopark Expy</div>
-          <div class="text-xs sm:text-sm text-slate-600 mt-0.5">Kakkanad Dispatch Base</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Services Section (Varied Editorial Layout) -->
-    <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-        <div class="max-w-2xl">
-          <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wider mb-2">Relocation Services</p>
-          <h2 class="font-display text-2xl sm:text-4xl font-bold text-ink tracking-tight">
-            Built for Kochi apartments, Infopark offices, and long-haul moves.
-          </h2>
-        </div>
-        <p class="text-sm sm:text-base text-slate-600 max-w-md">
-          Whether you are moving two streets down in Kakkanad or relocating your household across states, every move gets dedicated packing crew supervision.
-        </p>
+        <p class="text-xs sm:text-sm text-slate-600">Tap any service to pre-fill your quote</p>
       </div>
 
-      <div class="grid lg:grid-cols-12 gap-6">
-        <!-- Spotlight Service -->
-        <article class="lg:col-span-7 bg-white rounded-2xl border border-line overflow-hidden flex flex-col">
-          <div class="relative h-60 sm:h-72 overflow-hidden bg-sand">
-            <img src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&fit=crop&w=1000&q=80"
-                 alt="Trained movers carefully packing household cartons"
-                 class="w-full h-full object-cover" />
-            <div class="absolute top-4 left-4 px-3 py-1 rounded-md bg-pine text-white text-xs font-semibold">
-              Most Requested in Kochi
-            </div>
-          </div>
-          <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between gap-5">
+      <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <button type="button" data-service="2 BHK Home" class="text-left bg-white rounded-xl border border-line hover:border-signal overflow-hidden flex flex-col transition-colors cursor-pointer group">
+          <img src="./assets/home-shifting.jpg" alt="Stacked corrugated moving boxes and bubble wrap inside a home" class="w-full h-36 object-cover bg-sand" />
+          <div class="p-4 flex-1 flex flex-col justify-between gap-2">
             <div>
-              <h3 class="font-display text-xl sm:text-2xl font-bold text-ink">Home &amp; High-Rise Apartment Shifting</h3>
-              <p class="text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">
-                Complete room-by-room packing for 1 BHK to 4+ BHK homes and villas around Kakkanad, Infopark, Edappally, and Ernakulam. Includes bed/wardrobe dismantling, appliance cushioning, elevator padding, and room placement at your new home.
-              </p>
+              <h3 class="font-display font-bold text-base text-ink group-hover:text-signal transition-colors">Home Shifting</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">1–4 BHK flats &amp; villas around Kakkanad &amp; Kochi with dismantling and room placement.</p>
             </div>
-            <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-line">
-              <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-700">
-                <span class="px-2.5 py-1 rounded-md bg-paper border border-line">Cartons &amp; Wardrobe Boxes</span>
-                <span class="px-2.5 py-1 rounded-md bg-paper border border-line">Furniture Reassembly</span>
-                <span class="px-2.5 py-1 rounded-md bg-paper border border-line">Local &amp; Domestic</span>
-              </div>
-              <button type="button" data-service-pick="2 BHK Home" class="text-sm font-semibold text-signal hover:text-signalhover cursor-pointer">
-                Quote Home Move &rarr;
-              </button>
-            </div>
+            <span class="text-xs font-semibold text-signal">Quote Home &rarr;</span>
           </div>
-        </article>
+        </button>
 
-        <!-- Right Stacked Services -->
-        <div class="lg:col-span-5 flex flex-col gap-6">
-          <article class="bg-white rounded-2xl border border-line p-6 flex flex-col justify-between gap-4">
-            <div class="flex items-start justify-between gap-4">
-              <div>
-                <h3 class="font-display text-lg sm:text-xl font-bold text-ink">Infopark &amp; Corporate Office Moves</h3>
-                <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
-                  Overnight and weekend shifting for workstations, monitors, server racks, and labeled archive crates near Infopark &amp; SmartCity with zero weekday disruption.
-                </p>
-              </div>
+        <button type="button" data-service="IT / Office Shift" class="text-left bg-white rounded-xl border border-line hover:border-signal overflow-hidden flex flex-col transition-colors cursor-pointer group">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=80" alt="Modern corporate workspace" class="w-full h-36 object-cover bg-sand" />
+          <div class="p-4 flex-1 flex flex-col justify-between gap-2">
+            <div>
+              <h3 class="font-display font-bold text-base text-ink group-hover:text-signal transition-colors">Infopark Office Moves</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">Overnight &amp; weekend shifting for monitors, IT desks, and labeled crates near Infopark.</p>
             </div>
-            <div class="flex items-center justify-between pt-3 border-t border-line">
-              <span class="text-xs font-mono text-slate-500">ANTI-STATIC &bull; LABELED CRATES</span>
-              <button type="button" data-service-pick="IT / Office Relocation" class="text-sm font-semibold text-signal hover:text-signalhover cursor-pointer">
-                Book Office &rarr;
-              </button>
-            </div>
-          </article>
-
-          <article class="bg-white rounded-2xl border border-line overflow-hidden flex flex-col sm:flex-row lg:flex-col">
-            <div class="h-44 sm:w-44 lg:w-full lg:h-44 shrink-0 bg-sand overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=80"
-                   alt="Closed-body cargo carrier truck for intercity transit"
-                   class="w-full h-full object-cover" />
-            </div>
-            <div class="p-6 flex-1 flex flex-col justify-between gap-3">
-              <div>
-                <h3 class="font-display text-lg sm:text-xl font-bold text-ink">Car, Bike &amp; Closed-Body Fleet</h3>
-                <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
-                  Weather-sealed carriers and scratch-free two-wheeler crating from Kochi to Bangalore, Chennai, Hyderabad, Pune, and Delhi.
-                </p>
-              </div>
-              <div class="flex items-center justify-between pt-2">
-                <span class="text-xs font-mono text-slate-500">DOOR-TO-DOOR CARRIER</span>
-                <button type="button" data-service-pick="Car / Two-Wheeler" class="text-sm font-semibold text-signal hover:text-signalhover cursor-pointer">
-                  Quote Vehicle &rarr;
-                </button>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <!-- Secondary Row: Warehouse + Single-Item / Fragile -->
-      <div class="grid md:grid-cols-2 gap-6 mt-6">
-        <article class="bg-sand/70 rounded-2xl border border-line p-6 flex flex-col sm:flex-row gap-5 items-center">
-          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=80"
-               alt="Organized storage warehouse facility"
-               class="w-full sm:w-36 h-36 rounded-xl object-cover shrink-0 border border-line" />
-          <div>
-            <h3 class="font-display text-lg font-bold text-ink">Flexible Storage &amp; Transit Hold</h3>
-            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
-              Waiting for apartment handover or renovating in Kochi? Keep packed goods cleanly palletized until your move-in date.
-            </p>
+            <span class="text-xs font-semibold text-signal">Quote Office &rarr;</span>
           </div>
-        </article>
+        </button>
 
-        <article class="bg-sand/70 rounded-2xl border border-line p-6 flex flex-col justify-center">
-          <h3 class="font-display text-lg font-bold text-ink">PG, Hostel &amp; Single-Appliance Shifts</h3>
-          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
-            Moving within Kakkanad with just a bed, study desk, washing machine, fridge, or luggage boxes? Quick mini-truck &amp; two-helper dispatch available anytime, 24/7.
-          </p>
-          <div class="mt-3">
-            <button type="button" data-service-pick="PG / Few Items" class="text-sm font-semibold text-signal hover:text-signalhover cursor-pointer">
-              Request Mini-Shift Quote &rarr;
-            </button>
+        <button type="button" data-service="Car / Two-Wheeler" class="text-left bg-white rounded-xl border border-line hover:border-signal overflow-hidden flex flex-col transition-colors cursor-pointer group">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=700&q=80" alt="Closed cargo transport truck" class="w-full h-36 object-cover bg-sand" />
+          <div class="p-4 flex-1 flex flex-col justify-between gap-2">
+            <div>
+              <h3 class="font-display font-bold text-base text-ink group-hover:text-signal transition-colors">Car &amp; Bike Carrier</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">Closed-body carriers &amp; scratch-free bike crating across Kerala and major Indian metros.</p>
+            </div>
+            <span class="text-xs font-semibold text-signal">Quote Vehicle &rarr;</span>
           </div>
-        </article>
+        </button>
+
+        <button type="button" data-service="PG / Few Items" class="text-left bg-white rounded-xl border border-line hover:border-signal overflow-hidden flex flex-col transition-colors cursor-pointer group">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=80" alt="Palletized storage warehouse" class="w-full h-36 object-cover bg-sand" />
+          <div class="p-4 flex-1 flex flex-col justify-between gap-2">
+            <div>
+              <h3 class="font-display font-bold text-base text-ink group-hover:text-signal transition-colors">Storage &amp; Mini-Shifts</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">Short-term transit hold plus 24/7 mini-truck dispatch for single appliances and PG moves.</p>
+            </div>
+            <span class="text-xs font-semibold text-signal">Quote Mini-Shift &rarr;</span>
+          </div>
+        </button>
       </div>
     </section>
 
-    <!-- Interactive 3D Multi-Layer Packing Inspector -->
-    <section id="protection" class="bg-white border-y border-line py-14 sm:py-20">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="max-w-2xl mb-10">
-          <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wider mb-2">Interactive Packing Standard</p>
-          <h2 class="font-display text-2xl sm:text-4xl font-bold text-ink tracking-tight">
-            Inspect how every fragile item is sealed before loading.
-          </h2>
-          <p class="text-sm sm:text-base text-slate-600 mt-2">
-            Tap any layer below to inspect the 3D packing structure we use for TVs, monitors, kitchenware, and solid wood furniture.
-          </p>
-        </div>
+    <!-- Unified Packing Inspector + Routes & Steps Hub -->
+    <section id="hub" class="bg-white border-y border-line py-10 sm:py-14">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-start">
 
-        <div class="grid lg:grid-cols-12 gap-8 items-center">
-          <!-- Interactive 3D Crate Canvas -->
-          <div class="lg:col-span-6 bg-pine rounded-2xl p-4 sm:p-6 border border-emerald-950 relative overflow-hidden">
-            <div class="flex items-center justify-between text-xs text-emerald-200/90 mb-3 relative z-10">
-              <span class="font-mono">3D CARGO SHIELD PREVIEW</span>
-              <span id="layerReadout" class="px-2.5 py-0.5 rounded bg-pinedeep border border-emerald-700 font-mono text-amber-300">
-                ALL 4 LAYERS ACTIVE
-              </span>
+        <!-- Left: 3D Packing Shield (5 cols) -->
+        <div class="lg:col-span-5 space-y-4">
+          <div>
+            <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wider">4-Layer Protection</p>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-ink mt-1">Inspect our packing wrap</h2>
+          </div>
+
+          <div class="bg-pine rounded-2xl p-4 border border-emerald-950">
+            <div class="flex items-center justify-between text-[11px] text-emerald-200 mb-2">
+              <span class="font-mono">3D CARGO SHIELD</span>
+              <span id="layerReadout" class="px-2 py-0.5 rounded bg-pinedeep border border-emerald-700 font-mono text-amber-300">LAYER 01: BUBBLE CUSHION</span>
             </div>
-            <div class="relative h-64 sm:h-80 w-full">
+            <div class="h-52 sm:h-56 w-full relative">
               <canvas id="crateCanvas" class="w-full h-full cursor-grab active:cursor-grabbing"></canvas>
             </div>
-            <div class="mt-3 flex items-center justify-between text-xs text-emerald-200/80 relative z-10">
-              <span>Drag to rotate crate &bull; Tap layers on right</span>
-              <button type="button" id="resetCrateBtn" class="underline hover:text-white cursor-pointer">Reset view</button>
+            <div class="flex items-center justify-between text-[11px] text-emerald-200/80 mt-2">
+              <span>Drag to rotate</span>
+              <button type="button" id="resetCrateBtn" class="underline hover:text-white cursor-pointer">Reset</button>
             </div>
           </div>
 
-          <!-- 4 Interactive Layer Controls -->
-          <div class="lg:col-span-6 space-y-3" role="tablist" aria-label="Packing protection layers">
-            <button type="button" role="tab" aria-selected="true" data-layer="0"
-                    class="layer-tab w-full text-left p-4 sm:p-5 rounded-xl border border-line bg-paper hover:border-pine transition-colors cursor-pointer">
-              <div class="flex items-start gap-3.5">
-                <span class="layer-num w-8 h-8 rounded-lg bg-sand text-ink font-mono text-xs font-bold flex items-center justify-center shrink-0">01</span>
-                <div>
-                  <div class="font-display font-bold text-base">Anti-Shock Bubble Cushioning</div>
-                  <p class="text-xs sm:text-sm opacity-85 mt-1 leading-relaxed">
-                    Dual-density air bubble wrap around LED TVs, iMacs/monitors, glass tabletops, and delicate crockery to absorb road vibration.
-                  </p>
-                </div>
-              </div>
-            </button>
+          <!-- Compact 2x2 Layer Switcher -->
+          <div id="layerTabs" class="grid grid-cols-2 gap-2" role="tablist" aria-label="Packing layers">
+            <button type="button" role="tab" aria-selected="true" data-layer="0" class="tab-btn px-3 py-2.5 rounded-lg border border-line bg-paper text-left text-xs font-semibold cursor-pointer">01. Bubble Cushion</button>
+            <button type="button" role="tab" aria-selected="false" data-layer="1" class="tab-btn px-3 py-2.5 rounded-lg border border-line bg-paper text-left text-xs font-semibold cursor-pointer">02. 5-Ply Corrugated</button>
+            <button type="button" role="tab" aria-selected="false" data-layer="2" class="tab-btn px-3 py-2.5 rounded-lg border border-line bg-paper text-left text-xs font-semibold cursor-pointer">03. Foam Corner Guard</button>
+            <button type="button" role="tab" aria-selected="false" data-layer="3" class="tab-btn px-3 py-2.5 rounded-lg border border-line bg-paper text-left text-xs font-semibold cursor-pointer">04. Waterproof Seal</button>
+          </div>
+          <p id="layerDesc" class="text-xs sm:text-sm text-slate-600 bg-paper border border-line rounded-lg px-3.5 py-2.5 leading-relaxed"></p>
+        </div>
 
-            <button type="button" role="tab" aria-selected="false" data-layer="1"
-                    class="layer-tab w-full text-left p-4 sm:p-5 rounded-xl border border-line bg-paper hover:border-pine transition-colors cursor-pointer">
-              <div class="flex items-start gap-3.5">
-                <span class="layer-num w-8 h-8 rounded-lg bg-sand text-ink font-mono text-xs font-bold flex items-center justify-center shrink-0">02</span>
-                <div>
-                  <div class="font-display font-bold text-base">5-Ply Corrugated Sheet &amp; Carton</div>
-                  <p class="text-xs sm:text-sm opacity-85 mt-1 leading-relaxed">
-                    Heavy-duty corrugated rolls and double-wall cartons stop surface scratches on wardrobes, washing machines, and wooden dining tables.
-                  </p>
-                </div>
+        <!-- Right: Routes + Compact 4-Step Process (7 cols) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="bg-pinedeep text-white rounded-2xl p-5 sm:p-6 border border-emerald-950">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+              <div>
+                <p class="font-mono text-xs font-semibold text-amber-300 uppercase tracking-wider">Active Corridors</p>
+                <h2 class="font-display text-xl sm:text-2xl font-bold mt-0.5">Tap a route to quote</h2>
               </div>
-            </button>
+              <div id="routeTabs" class="flex flex-wrap gap-1.5" role="tablist" aria-label="Route regions">
+                <button type="button" role="tab" aria-selected="true" data-region="kochi" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 text-xs font-semibold cursor-pointer">Kochi Local</button>
+                <button type="button" role="tab" aria-selected="false" data-region="kerala" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 bg-pine text-emerald-100 text-xs font-semibold cursor-pointer">Kerala</button>
+                <button type="button" role="tab" aria-selected="false" data-region="india" class="route-tab min-h-[40px] px-3 rounded-lg border border-emerald-700 bg-pine text-emerald-100 text-xs font-semibold cursor-pointer">Pan-India</button>
+              </div>
+            </div>
 
-            <button type="button" role="tab" aria-selected="false" data-layer="2"
-                    class="layer-tab w-full text-left p-4 sm:p-5 rounded-xl border border-line bg-paper hover:border-pine transition-colors cursor-pointer">
-              <div class="flex items-start gap-3.5">
-                <span class="layer-num w-8 h-8 rounded-lg bg-sand text-ink font-mono text-xs font-bold flex items-center justify-center shrink-0">03</span>
-                <div>
-                  <div class="font-display font-bold text-base">High-Density Foam Edge &amp; Corner Guards</div>
-                  <p class="text-xs sm:text-sm opacity-85 mt-1 leading-relaxed">
-                    Reinforced corner sleeves protect furniture edges and appliance frames inside tight stairwells and service lifts.
-                  </p>
-                </div>
-              </div>
-            </button>
+            <div id="routesGrid" class="grid sm:grid-cols-2 gap-3"></div>
+          </div>
 
-            <button type="button" role="tab" aria-selected="false" data-layer="3"
-                    class="layer-tab w-full text-left p-4 sm:p-5 rounded-xl border border-line bg-paper hover:border-pine transition-colors cursor-pointer">
-              <div class="flex items-start gap-3.5">
-                <span class="layer-num w-8 h-8 rounded-lg bg-sand text-ink font-mono text-xs font-bold flex items-center justify-center shrink-0">04</span>
-                <div>
-                  <div class="font-display font-bold text-base">Monsoon-Proof Stretch Film &amp; Seal</div>
-                  <p class="text-xs sm:text-sm opacity-85 mt-1 leading-relaxed">
-                    Tight waterproof stretch wrap and labeled inventory tape keep moisture, rain, and dust out — essential for Kerala weather.
-                  </p>
-                </div>
-              </div>
-            </button>
+          <!-- Compact 4-Step Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="bg-paper rounded-xl border border-line p-3.5">
+              <div class="font-mono text-[11px] font-semibold text-signal">01 / SURVEY</div>
+              <div class="font-display font-bold text-sm text-ink mt-1">WhatsApp Quote</div>
+              <p class="text-xs text-slate-600 mt-0.5">Share route &amp; list for clear pricing.</p>
+            </div>
+            <div class="bg-paper rounded-xl border border-line p-3.5">
+              <div class="font-mono text-[11px] font-semibold text-signal">02 / PACK</div>
+              <div class="font-display font-bold text-sm text-ink mt-1">4-Layer Wrap</div>
+              <p class="text-xs text-slate-600 mt-0.5">Crew brings cartons, foam &amp; tools.</p>
+            </div>
+            <div class="bg-paper rounded-xl border border-line p-3.5">
+              <div class="font-mono text-[11px] font-semibold text-signal">03 / MOVE</div>
+              <div class="font-display font-bold text-sm text-ink mt-1">Tracked Carrier</div>
+              <p class="text-xs text-slate-600 mt-0.5">Strapped inside weather-safe trucks.</p>
+            </div>
+            <div class="bg-paper rounded-xl border border-line p-3.5">
+              <div class="font-mono text-[11px] font-semibold text-signal">04 / SETUP</div>
+              <div class="font-display font-bold text-sm text-ink mt-1">Unload &amp; Place</div>
+              <p class="text-xs text-slate-600 mt-0.5">Room placement &amp; bed reassembly.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Routes & Coverage Matrix -->
-    <section id="routes" class="bg-pinedeep text-white py-14 sm:py-20 border-b border-emerald-950">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
-          <div>
-            <p class="font-mono text-xs font-semibold text-amber-300 uppercase tracking-wider mb-2">Service Network</p>
-            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight">
-              Tap any route to pre-fill your quote.
-            </h2>
+    <!-- Compact Kakkanad Office Band -->
+    <section id="office" class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      <div class="bg-pine text-white rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6 border border-emerald-950">
+        <div class="space-y-2 max-w-2xl">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-emerald-300">
+            <span>KAKKANAD DISPATCH OFFICE</span>
+            <span aria-hidden="true">&bull;</span>
+            <span class="text-amber-300">&#9733; 4.9 (46 Reviews)</span>
+            <span aria-hidden="true">&bull;</span>
+            <span>OPEN 24 HOURS</span>
           </div>
-
-          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Coverage regions">
-            <button type="button" role="tab" aria-selected="true" data-route-group="kochi"
-                    class="route-tab min-h-[44px] px-4 rounded-lg border border-emerald-700 text-sm font-semibold transition-colors cursor-pointer">
-              Kochi Local
-            </button>
-            <button type="button" role="tab" aria-selected="false" data-route-group="kerala"
-                    class="route-tab min-h-[44px] px-4 rounded-lg border border-emerald-700 bg-pine text-emerald-100 text-sm font-semibold transition-colors cursor-pointer">
-              Across Kerala
-            </button>
-            <button type="button" role="tab" aria-selected="false" data-route-group="india"
-                    class="route-tab min-h-[44px] px-4 rounded-lg border border-emerald-700 bg-pine text-emerald-100 text-sm font-semibold transition-colors cursor-pointer">
-              Pan-India Express
-            </button>
-          </div>
+          <h2 class="font-display text-xl sm:text-2xl font-bold">Metro Packers and Movers</h2>
+          <p class="text-sm text-emerald-100/90 leading-relaxed">
+            Fifth Floor, Sunpaul Dezira Blueberry, 11/2271 - 5 C, Infopark Expy, near Infopark, Kakkanad, Kochi, Kerala 682039
+          </p>
         </div>
 
-        <div id="routesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
-      </div>
-    </section>
-
-    <!-- Process Steps -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-18">
-      <div class="max-w-xl mb-10">
-        <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wider mb-2">How It Works</p>
-        <h2 class="font-display text-2xl sm:text-3xl font-bold text-ink tracking-tight">
-          Clear process from WhatsApp inquiry to final room setup.
-        </h2>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div class="bg-white rounded-xl border border-line p-5">
-          <div class="font-mono text-xs font-semibold text-signal">STEP 01</div>
-          <h3 class="font-display font-bold text-lg text-ink mt-1.5">WhatsApp or Call Survey</h3>
-          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Share your pickup, drop, and item list on WhatsApp (<span class="font-mono">088915 05027</span>) for a transparent estimate.</p>
-        </div>
-        <div class="bg-white rounded-xl border border-line p-5">
-          <div class="font-mono text-xs font-semibold text-signal">STEP 02</div>
-          <h3 class="font-display font-bold text-lg text-ink mt-1.5">On-Time Crew Arrival</h3>
-          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Our trained team arrives with cartons, bubble rolls, foam guards, and tools for dismantling furniture.</p>
-        </div>
-        <div class="bg-white rounded-xl border border-line p-5">
-          <div class="font-mono text-xs font-semibold text-signal">STEP 03</div>
-          <h3 class="font-display font-bold text-lg text-ink mt-1.5">Protected Transit</h3>
-          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Careful loading, strapping inside weather-protected trucks, and coordinator updates until delivery.</p>
-        </div>
-        <div class="bg-white rounded-xl border border-line p-5">
-          <div class="font-mono text-xs font-semibold text-signal">STEP 04</div>
-          <h3 class="font-display font-bold text-lg text-ink mt-1.5">Unload &amp; Reassemble</h3>
-          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Boxes and heavy furniture are placed in the exact rooms you direct, with beds and tables reassembled.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Kakkanad Office & Verified Maps Proof -->
-    <section id="location" class="bg-sand/75 border-t border-line py-14 sm:py-18">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-stretch">
-        <div class="lg:col-span-7 bg-white rounded-2xl border border-line p-6 sm:p-8 flex flex-col justify-between gap-6">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-paper border border-line text-xs font-semibold text-pine mb-4">
-              <span>Kakkanad Dispatch Office</span>
-              <span aria-hidden="true">&bull;</span>
-              <span class="text-signal">Open 24 Hours</span>
-            </div>
-            <h2 class="font-display text-2xl sm:text-3xl font-bold text-ink">
-              Metro Packers and Movers
-            </h2>
-            <p class="text-sm sm:text-base text-slate-700 mt-3 leading-relaxed">
-              Fifth Floor, Sunpaul Dezira Blueberry, 11/2271 - 5 C,<br />
-              Infopark Expy, near Infopark, Kakkanad,<br />
-              Kochi, Kerala 682039
-            </p>
-          </div>
-
-          <div class="grid sm:grid-cols-2 gap-3 pt-4 border-t border-line">
-            <a href="tel:+918891505027"
-               class="min-h-[46px] px-4 py-2.5 rounded-lg bg-pine hover:bg-pinedeep text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
-              <span>Call</span>
-              <span class="font-mono">088915 05027</span>
-            </a>
-            <a href="https://www.google.com/maps/place/Metro+Packers+and+Movers/data=!4m7!3m6!1s0x3b080df81d5aea6b:0x498a66755afef71!8m2!3d10.0017705!4d76.3616794!16s%2Fg%2F11zd2pqvd0!19sChIJa-paHfgNCDsRce-vVWemmAQ"
-               target="_blank" rel="noopener"
-               class="min-h-[46px] px-4 py-2.5 rounded-lg border border-line bg-paper hover:bg-sand text-ink font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
-              <span>Open in Google Maps &rarr;</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="lg:col-span-5 bg-pine text-white rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6 border border-emerald-950">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono uppercase tracking-wider text-emerald-300">Google Maps Rating</span>
-              <span class="text-amber-300 text-sm font-semibold">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            </div>
-            <div class="font-display text-4xl sm:text-5xl font-bold mt-2">4.9 <span class="text-lg font-normal text-emerald-200">/ 5.0</span></div>
-            <p class="text-xs text-emerald-200/80 mt-1">Based on 46 verified Google Maps reviews</p>
-
-            <div class="mt-5 p-4 rounded-xl bg-pinedeep border border-emerald-800/70">
-              <p class="text-sm text-emerald-50 italic leading-relaxed">
-                &ldquo;They made what is usually a stressful process completely hassle-free.&rdquo;
-              </p>
-              <div class="text-[11px] text-emerald-300 mt-2 font-mono">
-                NEAR INFOPARK &bull; KAKKANAD, KOCHI
-              </div>
-            </div>
-          </div>
-
-          <a href="https://wa.me/918891505027?text=Hi%20Metro%20Packers%20and%20Movers%20team%2C%20I%20saw%20your%20Google%20reviews%20and%20would%20like%20a%20moving%20quote."
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <a href="tel:+918891505027" class="min-h-[44px] px-4 py-2.5 rounded-lg bg-white text-ink hover:bg-sand font-mono font-semibold text-sm inline-flex items-center transition-colors">
+            Call 088915 05027
+          </a>
+          <a href="https://www.google.com/maps/place/Metro+Packers+and+Movers/data=!4m7!3m6!1s0x3b080df81d5aea6b:0x498a66755afef71!8m2!3d10.0017705!4d76.3616794!16s%2Fg%2F11zd2pqvd0!19sChIJa-paHfgNCDsRce-vVWemmAQ"
              target="_blank" rel="noopener"
-             class="min-h-[46px] px-4 py-2.5 rounded-lg bg-signal hover:bg-signalhover text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
-            <span>Chat on WhatsApp Now &rarr;</span>
+             class="min-h-[44px] px-4 py-2.5 rounded-lg border border-emerald-700 hover:bg-pinedeep text-white text-sm font-semibold inline-flex items-center transition-colors">
+            Google Maps
+          </a>
+          <a href="https://wa.me/918891505027?text=Hi%20Metro%20Packers%20and%20Movers%20team%2C%20I%20would%20like%20a%20moving%20quote."
+             target="_blank" rel="noopener"
+             class="min-h-[44px] px-4 py-2.5 rounded-lg bg-signal hover:bg-signalhover text-white text-sm font-semibold inline-flex items-center transition-colors">
+            WhatsApp &rarr;
           </a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="bg-ink text-slate-300 py-10 border-t border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-      <div>
-        <div class="font-display font-bold text-white text-base">Metro Packers and Movers</div>
-        <div class="text-xs sm:text-sm text-slate-400 mt-1">
-          Infopark Expy, Kakkanad, Kochi, Kerala 682039 &bull; Open 24 Hours
-        </div>
-      </div>
-      <div class="flex flex-wrap items-center gap-3">
-        <a href="tel:+918891505027" class="min-h-[44px] inline-flex items-center px-4 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-sm font-mono transition-colors">
-          088915 05027
-        </a>
-        <a href="https://wa.me/918891505027" target="_blank" rel="noopener" class="min-h-[44px] inline-flex items-center px-4 rounded-lg bg-signal hover:bg-signalhover text-white text-sm font-semibold transition-colors">
-          WhatsApp Quote
-        </a>
-      </div>
+  <!-- Compact Footer -->
+  <footer class="bg-ink text-slate-400 py-6 border-t border-slate-800 text-xs sm:text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <div><strong class="text-white">Metro Packers and Movers</strong> &bull; Infopark Expy, Kakkanad, Kochi 682039</div>
+      <div class="font-mono text-slate-300">24/7 Dispatch: <a href="tel:+918891505027" class="underline hover:text-white">088915 05027</a></div>
     </div>
   </footer>
 
-  <!-- Sticky Mobile Action Dock -->
-  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-line px-3 py-2.5 grid grid-cols-2 gap-2.5 shadow-lg">
-    <a href="tel:+918891505027"
-       class="min-h-[44px] rounded-lg border border-line bg-paper text-ink font-mono font-semibold text-sm flex items-center justify-center gap-1.5">
+  <!-- Sticky Mobile Dock -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-line px-3 py-2 grid grid-cols-2 gap-2.5 shadow-lg">
+    <a href="tel:+918891505027" class="min-h-[44px] rounded-lg border border-line bg-paper text-ink font-mono font-semibold text-sm flex items-center justify-center">
       Call 088915 05027
     </a>
-    <a href="#quote"
-       class="min-h-[44px] rounded-lg bg-signal text-white font-semibold text-sm flex items-center justify-center gap-1.5">
+    <a href="#quote" class="min-h-[44px] rounded-lg bg-signal text-white font-semibold text-sm flex items-center justify-center">
       Get Quote
     </a>
   </div>
 
   <script>
     (function () {
+      const WA_NUMBER = '918891505027';
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const $ = (id) => document.getElementById(id);
 
-      // 1. Quote Form, Quick Chips, and Live WhatsApp Preview
-      const form = document.getElementById('quoteForm');
-      const pickupEl = document.getElementById('pickup');
-      const dropEl = document.getElementById('drop');
-      const moveTypeEl = document.getElementById('moveType');
-      const moveDateEl = document.getElementById('moveDate');
-      const packingEl = document.getElementById('packingLevel');
-      const liftEl = document.getElementById('liftAccess');
-      const previewEl = document.getElementById('msgPreview');
-      const previewBtn = document.getElementById('togglePreviewBtn');
+      const fields = {
+        pickup: $('pickup'),
+        drop: $('drop'),
+        moveType: $('moveType'),
+        moveDate: $('moveDate'),
+        packing: $('packingLevel'),
+        lift: $('liftAccess')
+      };
+      const form = $('quoteForm');
+      const feedbackEl = $('formFeedback');
+      const previewEl = $('msgPreview');
+      const previewBtn = $('togglePreviewBtn');
 
       function buildQuoteText() {
-        const pickup = pickupEl.value.trim() || 'Kakkanad, Kochi';
-        const drop = dropEl.value.trim() || 'To be confirmed';
-        const type = moveTypeEl.value;
-        const date = moveDateEl.value || 'Flexible';
-        const pack = packingEl.value;
-        const lift = liftEl.value;
         return [
-          'Hi Metro Packers and Movers (Kakkanad), I would like a moving quote:',
-          `• Pickup: ${pickup}`,
-          `• Drop: ${drop}`,
-          `• Move Size: ${type}`,
-          `• Packing: ${pack}`,
-          `• Access: ${lift}`,
-          `• Date: ${date}`
+          'Hi Metro Packers and Movers (Kakkanad), I need a quote:',
+          `• Pickup: ${fields.pickup.value.trim() || 'Kakkanad, Kochi'}`,
+          `• Drop: ${fields.drop.value.trim() || 'To be confirmed'}`,
+          `• Size: ${fields.moveType.value}`,
+          `• Packing: ${fields.packing.value}`,
+          `• Access: ${fields.lift.value}`,
+          `• Date: ${fields.moveDate.value || 'Flexible'}`
         ].join('\n');
       }
 
-      function refreshPreview() {
+      function syncPreview() {
         if (!previewEl.classList.contains('hidden')) {
           previewEl.textContent = buildQuoteText();
         }
       }
 
-      [pickupEl, dropEl, moveTypeEl, moveDateEl, packingEl, liftEl].forEach(el => {
-        el.addEventListener('input', refreshPreview);
-        el.addEventListener('change', refreshPreview);
+      function applyPrefill({ pickup, drop, moveType, scroll = true }) {
+        if (pickup) fields.pickup.value = pickup;
+        if (drop) fields.drop.value = drop;
+        if (moveType) fields.moveType.value = moveType;
+        feedbackEl.classList.add('hidden');
+        syncPreview();
+        if (scroll) {
+          $('quote').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
+          (drop ? fields.moveDate : fields.drop).focus();
+        }
+      }
+
+      form.addEventListener('input', syncPreview);
+      form.addEventListener('change', syncPreview);
+
+      $('quickChips').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-drop]');
+        if (btn) applyPrefill({ drop: btn.dataset.drop, scroll: false });
+      });
+
+      $('servicesGrid').addEventListener('click', (e) => {
+        const card = e.target.closest('[data-service]');
+        if (card) applyPrefill({ moveType: card.dataset.service, scroll: true });
       });
 
       previewBtn.addEventListener('click', () => {
-        previewEl.classList.toggle('hidden');
-        previewBtn.textContent = previewEl.classList.contains('hidden') ? 'Preview message' : 'Hide preview';
-        if (!previewEl.classList.contains('hidden')) {
-          previewEl.textContent = buildQuoteText();
-        }
-      });
-
-      document.querySelectorAll('[data-fill-pickup]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          pickupEl.value = btn.dataset.fillPickup;
-          refreshPreview();
-        });
-      });
-
-      document.querySelectorAll('[data-fill-drop]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          dropEl.value = btn.dataset.fillDrop;
-          refreshPreview();
-        });
-      });
-
-      document.querySelectorAll('[data-service-pick]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          moveTypeEl.value = btn.dataset.servicePick;
-          refreshPreview();
-          document.getElementById('quote').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
-          dropEl.focus();
-        });
+        const isHidden = previewEl.classList.toggle('hidden');
+        previewBtn.textContent = isHidden ? 'Preview message' : 'Hide preview';
+        if (!isHidden) previewEl.textContent = buildQuoteText();
       });
 
       form.addEventListener('submit', (e) => {
         e.preventDefault();
-        const text = encodeURIComponent(buildQuoteText());
-        window.open(`https://wa.me/918891505027?text=${text}`, '_blank', 'noopener');
+        if (!fields.pickup.value.trim() || !fields.drop.value.trim()) {
+          feedbackEl.textContent = 'Please enter both pickup area and drop destination.';
+          feedbackEl.classList.remove('hidden');
+          (!fields.pickup.value.trim() ? fields.pickup : fields.drop).focus();
+          return;
+        }
+        feedbackEl.classList.add('hidden');
+        window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(buildQuoteText())}`, '_blank', 'noopener');
       });
 
-      // 2. Routes Switcher
-      const ROUTE_DATA = {
+      // Routes (single source of truth + delegated clicks)
+      const ROUTES = {
         kochi: [
-          { from: 'Kakkanad / Infopark', to: 'Edappally & Lulu Corridor', tag: 'Same-Day Shift', eta: '3–5 hrs' },
-          { from: 'Kakkanad', to: 'Vyttila & Panampilly Nagar', tag: 'Apartment Move', eta: '3–5 hrs' },
-          { from: 'Infopark Phase 1 & 2', to: 'SmartCity / Kalamassery', tag: 'IT & PG Shift', eta: '2–4 hrs' },
-          { from: 'Kakkanad', to: 'Aluva & Angamaly', tag: 'Home Shifting', eta: '4–6 hrs' },
-          { from: 'Palarivattom', to: 'Thrippunithura & Maradu', tag: 'Villa & Flat', eta: '4–6 hrs' },
-          { from: 'Ernakulam South', to: 'Fort Kochi & Willingdon', tag: 'Door-to-Door', eta: '4–6 hrs' }
+          ['Kakkanad / Infopark', 'Edappally & Lulu', 'Same-Day · 3–5 hrs'],
+          ['Kakkanad', 'Vyttila & Panampilly', 'Flat Shift · 3–5 hrs'],
+          ['Infopark Phase 1–2', 'SmartCity / Kalamassery', 'IT & PG · 2–4 hrs'],
+          ['Palarivattom', 'Aluva & Thrippunithura', 'Home · 4–6 hrs']
         ],
         kerala: [
-          { from: 'Kochi (Kakkanad)', to: 'Trivandrum (Technopark)', tag: 'Next-Day Delivery', eta: '6–8 hrs transit' },
-          { from: 'Kochi (Kakkanad)', to: 'Kozhikode (Calicut)', tag: 'Dedicated Truck', eta: '6–8 hrs transit' },
-          { from: 'Kochi', to: 'Thrissur & Palakkad', tag: 'Same-Day Option', eta: '3–5 hrs transit' },
-          { from: 'Kochi', to: 'Kottayam & Thiruvalla', tag: 'Home & Office', eta: '3–4 hrs transit' },
-          { from: 'Kochi', to: 'Kollam & Alappuzha', tag: 'Protected Transit', eta: '4–5 hrs transit' },
-          { from: 'Kochi', to: 'Kannur & Kasaragod', tag: 'Closed Carrier', eta: '8–10 hrs transit' }
+          ['Kochi (Kakkanad)', 'Trivandrum (Technopark)', 'Next-Day · 6–8 hrs'],
+          ['Kochi (Kakkanad)', 'Kozhikode (Calicut)', 'Dedicated · 6–8 hrs'],
+          ['Kochi', 'Thrissur & Palakkad', 'Same-Day · 3–5 hrs'],
+          ['Kochi', 'Kottayam & Kollam', 'Protected · 3–5 hrs']
         ],
         india: [
-          { from: 'Kochi', to: 'Bangalore (IT Corridors)', tag: 'Daily Express', eta: '1–2 days' },
-          { from: 'Kochi', to: 'Chennai', tag: 'Home & Car Carrier', eta: '1–2 days' },
-          { from: 'Kochi', to: 'Hyderabad', tag: 'Door-to-Door', eta: '2–3 days' },
-          { from: 'Kochi', to: 'Pune & Mumbai', tag: 'Closed-Body Fleet', eta: '3–4 days' },
-          { from: 'Kochi', to: 'Delhi NCR / Gurgaon', tag: 'Insured Transit', eta: '4–6 days' },
-          { from: 'Kochi', to: 'Coimbatore & Mysuru', tag: 'Direct Carrier', eta: '1 day' }
+          ['Kochi', 'Bangalore (IT Corridors)', 'Express · 1–2 days'],
+          ['Kochi', 'Chennai', 'Carrier · 1–2 days'],
+          ['Kochi', 'Hyderabad', 'Door-to-Door · 2–3 days'],
+          ['Kochi', 'Pune, Mumbai & Delhi', 'Closed Fleet · 3–6 days']
         ]
       };
 
-      const routesGrid = document.getElementById('routesGrid');
-      const routeTabs = document.querySelectorAll('.route-tab');
+      const routesGrid = $('routesGrid');
+      const routeTabs = $('routeTabs');
 
-      function renderRoutes(groupKey) {
-        const items = ROUTE_DATA[groupKey] || [];
-        routesGrid.innerHTML = items.map(item => `
-          <button type="button"
-                  data-rfrom="${item.from}"
-                  data-rto="${item.to}"
-                  class="route-card text-left p-5 rounded-xl bg-pine border border-emerald-800/80 hover:border-signal transition-colors cursor-pointer group">
-            <div class="flex items-center justify-between gap-2 text-[11px] font-mono text-emerald-300">
-              <span>${item.tag}</span>
-              <span>${item.eta}</span>
-            </div>
-            <div class="font-display font-bold text-base sm:text-lg text-white mt-2 group-hover:text-amber-300 transition-colors">
-              ${item.from} &rarr; ${item.to}
-            </div>
-            <div class="text-xs text-emerald-200/80 mt-2">
-              Tap to quote this route &rarr;
+      function renderRoutes(region) {
+        routesGrid.innerHTML = (ROUTES[region] || []).map(([from, to, meta]) => `
+          <button type="button" data-rfrom="${from}" data-rto="${to}"
+                  class="text-left p-3.5 rounded-xl bg-pine border border-emerald-800/80 hover:border-signal transition-colors cursor-pointer group">
+            <div class="font-mono text-[11px] text-emerald-300">${meta}</div>
+            <div class="font-display font-bold text-sm sm:text-base text-white mt-1 group-hover:text-amber-300 transition-colors">
+              ${from} &rarr; ${to}
             </div>
           </button>
         `).join('');
-
-        routesGrid.querySelectorAll('.route-card').forEach(card => {
-          card.addEventListener('click', () => {
-            pickupEl.value = card.dataset.rfrom;
-            dropEl.value = card.dataset.rto;
-            refreshPreview();
-            document.getElementById('quote').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
-          });
-        });
       }
 
-      routeTabs.forEach(tab => {
-        tab.addEventListener('click', () => {
-          routeTabs.forEach(t => {
-            t.setAttribute('aria-selected', 'false');
-            t.classList.add('bg-pine', 'text-emerald-100');
-          });
-          tab.setAttribute('aria-selected', 'true');
-          tab.classList.remove('bg-pine', 'text-emerald-100');
-          renderRoutes(tab.dataset.routeGroup);
+      routeTabs.addEventListener('click', (e) => {
+        const tab = e.target.closest('.route-tab');
+        if (!tab) return;
+        routeTabs.querySelectorAll('.route-tab').forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', String(active));
+          t.classList.toggle('bg-pine', !active);
+          t.classList.toggle('text-emerald-100', !active);
         });
+        renderRoutes(tab.dataset.region);
+      });
+
+      routesGrid.addEventListener('click', (e) => {
+        const card = e.target.closest('[data-rfrom]');
+        if (card) applyPrefill({ pickup: card.dataset.rfrom, drop: card.dataset.rto, scroll: true });
       });
 
       renderRoutes('kochi');
 
-      // 3. Subtle Hero Ambient Three.js Geometry (calm geometric cargo nodes)
-      (function initHeroScene() {
-        const canvas = document.getElementById('heroCanvas');
-        if (!canvas || !window.THREE) return;
-        let renderer;
+      // 3D Packing Shield (single focused WebGL context, pauses when offscreen/hidden)
+      const LAYER_INFO = [
+        { label: 'LAYER 01: BUBBLE CUSHION', desc: 'Dual-density air bubble wrap cushions LED TVs, monitors, and glass items against road shock.' },
+        { label: 'LAYER 02: 5-PLY CORRUGATED', desc: 'Heavy-duty corrugated rolls and cartons stop scratches on wardrobes, fridges, and appliances.' },
+        { label: 'LAYER 03: FOAM EDGE GUARDS', desc: 'Reinforced corner foam protects furniture frames inside tight stairwells and service lifts.' },
+        { label: 'LAYER 04: WATERPROOF SEAL', desc: 'Tight monsoon-proof stretch wrap locks out rain, dust, and humidity during transit.' }
+      ];
+
+      const canvas = $('crateCanvas');
+      const layerReadout = $('layerReadout');
+      const layerDesc = $('layerDesc');
+      const layerTabs = $('layerTabs');
+      let setVisualLayer = () => {};
+
+      if (canvas && window.THREE) {
         try {
-          renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-        } catch (err) {
-          return;
-        }
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
-        camera.position.set(0, 1.5, 10);
+          const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+          const scene = new THREE.Scene();
+          const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 50);
+          camera.position.set(3.0, 2.3, 4.0);
+          camera.lookAt(0, 0, 0);
 
-        const resize = () => {
-          const parent = canvas.parentElement;
-          const w = parent.clientWidth || 800;
-          const h = parent.clientHeight || 500;
-          renderer.setSize(w, h, false);
-          camera.aspect = w / h;
-          camera.updateProjectionMatrix();
-        };
-        resize();
-        window.addEventListener('resize', resize);
+          const resize = () => {
+            const w = canvas.parentElement.clientWidth || 360;
+            const h = canvas.parentElement.clientHeight || 220;
+            renderer.setSize(w, h, false);
+            camera.aspect = w / h;
+            camera.updateProjectionMatrix();
+          };
+          resize();
+          window.addEventListener('resize', resize);
 
-        scene.add(new THREE.AmbientLight(0xffffff, 0.65));
-        const keyLight = new THREE.DirectionalLight(0xea580c, 1.2);
-        keyLight.position.set(6, 7, 6);
-        scene.add(keyLight);
+          scene.add(new THREE.AmbientLight(0xffffff, 0.85));
+          const light = new THREE.DirectionalLight(0xfff7ed, 1.1);
+          light.position.set(4, 6, 5);
+          scene.add(light);
 
-        const group = new THREE.Group();
-        scene.add(group);
+          const crate = new THREE.Group();
+          scene.add(crate);
 
-        const crateMat = new THREE.MeshStandardMaterial({ color: 0x1e463a, roughness: 0.55, metalness: 0.15 });
-        const wireMat = new THREE.MeshBasicMaterial({ color: 0xea580c, wireframe: true, transparent: true, opacity: 0.25 });
+          crate.add(new THREE.Mesh(
+            new THREE.BoxGeometry(1.1, 0.86, 0.62),
+            new THREE.MeshStandardMaterial({ color: 0xf6f5f1, roughness: 0.4 })
+          ));
 
-        const items = [];
-        for (let i = 0; i < 10; i++) {
-          const s = 0.45 + (i % 3) * 0.22;
-          const mesh = new THREE.Mesh(new THREE.BoxGeometry(s * 1.2, s, s), i % 2 === 0 ? wireMat : crateMat);
-          mesh.position.set((i - 4.5) * 1.25, ((i % 3) - 1) * 1.3, -1.5 - (i % 4) * 0.8);
-          mesh.rotation.set(i * 0.4, i * 0.6, 0);
-          mesh.userData = { baseY: mesh.position.y, speed: 0.002 + (i % 4) * 0.001, phase: i * 0.7 };
-          group.add(mesh);
-          items.push(mesh);
-        }
+          const meshes = [
+            new THREE.Mesh(new THREE.BoxGeometry(1.32, 1.06, 0.84), new THREE.MeshStandardMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.35 })),
+            new THREE.Mesh(new THREE.BoxGeometry(1.56, 1.28, 1.06), new THREE.MeshStandardMaterial({ color: 0xd97706, transparent: true, opacity: 0.5 })),
+            new THREE.Mesh(new THREE.BoxGeometry(1.68, 1.40, 1.18), new THREE.MeshBasicMaterial({ color: 0xea580c, wireframe: true, transparent: true, opacity: 0.9 })),
+            new THREE.Mesh(new THREE.BoxGeometry(1.82, 1.52, 1.30), new THREE.MeshStandardMaterial({ color: 0x34d399, transparent: true, opacity: 0.2 }))
+          ];
+          const baseOpacities = [0.35, 0.5, 0.9, 0.22];
+          meshes.forEach((m) => crate.add(m));
 
-        const renderFrame = (t) => {
-          if (!reducedMotion) {
-            items.forEach(m => {
-              m.rotation.y += m.userData.speed;
-              m.position.y = m.userData.baseY + Math.sin(t * 0.0008 + m.userData.phase) * 0.18;
+          setVisualLayer = (idx) => {
+            meshes.forEach((m, i) => {
+              const active = i === idx;
+              m.material.opacity = active ? Math.min(0.95, baseOpacities[i] + 0.38) : 0.12;
+              const s = active ? 1.06 : 0.98;
+              m.scale.set(s, s, s);
             });
-            requestAnimationFrame(renderFrame);
-          }
-          renderer.render(scene, camera);
-        };
-        renderFrame(0);
-      })();
+          };
 
-      // 4. Interactive 4-Layer 3D Packing Inspector
-      (function initCrateInspector() {
-        const canvas = document.getElementById('crateCanvas');
-        const readout = document.getElementById('layerReadout');
-        const resetBtn = document.getElementById('resetCrateBtn');
-        const layerTabs = document.querySelectorAll('.layer-tab');
-        if (!canvas || !window.THREE) return;
-
-        let renderer;
-        try {
-          renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-        } catch (err) {
-          return;
-        }
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 50);
-        camera.position.set(3.2, 2.5, 4.2);
-        camera.lookAt(0, 0, 0);
-
-        const resize = () => {
-          const w = canvas.parentElement.clientWidth || 400;
-          const h = canvas.parentElement.clientHeight || 300;
-          renderer.setSize(w, h, false);
-          camera.aspect = w / h;
-          camera.updateProjectionMatrix();
-        };
-        resize();
-        window.addEventListener('resize', resize);
-
-        scene.add(new THREE.AmbientLight(0xffffff, 0.85));
-        const dir = new THREE.DirectionalLight(0xfff7ed, 1.1);
-        dir.position.set(4, 6, 5);
-        scene.add(dir);
-
-        const crateRoot = new THREE.Group();
-        scene.add(crateRoot);
-
-        // Core protected item (e.g. TV / glass unit)
-        const coreMesh = new THREE.Mesh(
-          new THREE.BoxGeometry(1.15, 0.9, 0.65),
-          new THREE.MeshStandardMaterial({ color: 0xf6f5f1, roughness: 0.4, metalness: 0.1 })
-        );
-        crateRoot.add(coreMesh);
-
-        // Layer 0: Bubble cushioning
-        const bubbleLayer = new THREE.Mesh(
-          new THREE.BoxGeometry(1.38, 1.12, 0.88),
-          new THREE.MeshStandardMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.35, roughness: 0.25 })
-        );
-        crateRoot.add(bubbleLayer);
-
-        // Layer 1: 5-Ply Corrugated Box
-        const cartonLayer = new THREE.Mesh(
-          new THREE.BoxGeometry(1.62, 1.34, 1.1),
-          new THREE.MeshStandardMaterial({ color: 0xd97706, transparent: true, opacity: 0.52, roughness: 0.7 })
-        );
-        crateRoot.add(cartonLayer);
-
-        // Layer 2: Edge/Corner Foam Guards (wireframe accent frame)
-        const cornerLayer = new THREE.Mesh(
-          new THREE.BoxGeometry(1.74, 1.46, 1.22),
-          new THREE.MeshBasicMaterial({ color: 0xea580c, wireframe: true, transparent: true, opacity: 0.9 })
-        );
-        crateRoot.add(cornerLayer);
-
-        // Layer 3: Waterproof Stretch Seal
-        const sealLayer = new THREE.Mesh(
-          new THREE.BoxGeometry(1.88, 1.58, 1.34),
-          new THREE.MeshStandardMaterial({ color: 0x34d399, transparent: true, opacity: 0.18, roughness: 0.15 })
-        );
-        crateRoot.add(sealLayer);
-
-        const layers = [
-          { mesh: bubbleLayer, name: 'LAYER 01: BUBBLE CUSHION', baseOpacity: 0.35 },
-          { mesh: cartonLayer, name: 'LAYER 02: 5-PLY CORRUGATED', baseOpacity: 0.52 },
-          { mesh: cornerLayer, name: 'LAYER 03: FOAM EDGE GUARDS', baseOpacity: 0.9 },
-          { mesh: sealLayer, name: 'LAYER 04: WATERPROOF SEAL', baseOpacity: 0.2 }
-        ];
-
-        let activeLayer = 0;
-        function highlightLayer(idx) {
-          activeLayer = idx;
-          layers.forEach((l, i) => {
-            const isSelected = i === idx;
-            l.mesh.material.opacity = isSelected ? Math.min(0.95, l.baseOpacity + 0.38) : 0.12;
-            const scale = isSelected ? 1.07 : 0.98;
-            l.mesh.scale.set(scale, scale, scale);
+          let dragging = false, px = 0, py = 0, ry = 0.55, rx = 0.25, visible = true;
+          canvas.addEventListener('pointerdown', (e) => { dragging = true; px = e.clientX; py = e.clientY; });
+          window.addEventListener('pointerup', () => { dragging = false; });
+          window.addEventListener('pointermove', (e) => {
+            if (!dragging) return;
+            ry += (e.clientX - px) * 0.01;
+            rx = Math.max(-0.8, Math.min(0.8, rx + (e.clientY - py) * 0.01));
+            px = e.clientX; py = e.clientY;
           });
-          readout.textContent = layers[idx].name;
-        }
+          $('resetCrateBtn').addEventListener('click', () => { ry = 0.55; rx = 0.25; });
 
-        layerTabs.forEach(tab => {
-          tab.addEventListener('click', () => {
-            layerTabs.forEach(t => t.setAttribute('aria-selected', 'false'));
-            tab.setAttribute('aria-selected', 'true');
-            highlightLayer(parseInt(tab.dataset.layer, 10));
-          });
-        });
-
-        highlightLayer(0);
-
-        let dragging = false, prevX = 0, prevY = 0;
-        let targetRotY = 0.55, targetRotX = 0.25;
-
-        canvas.addEventListener('pointerdown', (e) => {
-          dragging = true;
-          prevX = e.clientX;
-          prevY = e.clientY;
-        });
-        window.addEventListener('pointerup', () => { dragging = false; });
-        window.addEventListener('pointermove', (e) => {
-          if (!dragging) return;
-          targetRotY += (e.clientX - prevX) * 0.01;
-          targetRotX = Math.max(-0.8, Math.min(0.8, targetRotX + (e.clientY - prevY) * 0.01));
-          prevX = e.clientX;
-          prevY = e.clientY;
-        });
-
-        resetBtn.addEventListener('click', () => {
-          targetRotY = 0.55;
-          targetRotX = 0.25;
-        });
-
-        const loop = () => {
-          if (!dragging && !reducedMotion) {
-            targetRotY += 0.0035;
+          if ('IntersectionObserver' in window) {
+            new IntersectionObserver((entries) => { visible = entries[0].isIntersecting; }, { threshold: 0.05 }).observe(canvas);
           }
-          crateRoot.rotation.y += (targetRotY - crateRoot.rotation.y) * 0.12;
-          crateRoot.rotation.x += (targetRotX - crateRoot.rotation.x) * 0.12;
-          renderer.render(scene, camera);
-          requestAnimationFrame(loop);
-        };
-        loop();
-      })();
+
+          const tick = () => {
+            if (visible && !document.hidden) {
+              if (!dragging && !reducedMotion) ry += 0.0035;
+              crate.rotation.y += (ry - crate.rotation.y) * 0.14;
+              crate.rotation.x += (rx - crate.rotation.x) * 0.14;
+              renderer.render(scene, camera);
+            }
+            requestAnimationFrame(tick);
+          };
+          tick();
+        } catch (err) { /* WebGL unavailable fallback: text controls remain active */ }
+      }
+
+      function selectLayer(idx) {
+        layerTabs.querySelectorAll('.tab-btn').forEach((btn, i) => {
+          btn.setAttribute('aria-selected', String(i === idx));
+        });
+        layerReadout.textContent = LAYER_INFO[idx].label;
+        layerDesc.textContent = LAYER_INFO[idx].desc;
+        setVisualLayer(idx);
+      }
+
+      layerTabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-layer]');
+        if (btn) selectLayer(Number(btn.dataset.layer));
+      });
+
+      selectLayer(0);
     })();
   </script>
 </body>
